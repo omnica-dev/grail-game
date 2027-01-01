@@ -1,0 +1,213 @@
+GRAIL GAME — a text adventure in the old style. (MVP)
+Type HELP if the mist confuses you, HINT if it doesn't help.
+
+
+        /\              /\
+       /  \    _  _    /  \
+      / /\ \  ( \/ )  / /\ \
+     / /  \ \  \  /  / /  \ \
+    /_/____\_\  \/  /_/____\_\
+        ||   ~ mist ~   ||
+   -----||--------------||-----
+        [==]  clip-clop  [==]
+
+THE MISTY ROAD
+You are a knight of questionable funding. Your horse is two coconut shells and optimism. A castle looms NORTH. Your quest: find the Grail, or at least a decent cup.
+Exits: NORTH.
+
+> USE COCONUTS
+Clip-clop. Clip-clop. Somewhere, a historian quietly gives up. (+5 silliness)
+
+> NORTH
+
+          |>>>          |>>>
+      _  _|_  _     _  _|_  _
+     |;|_|;|_|;|   |;|_|;|_|;|
+      \\:  .  /     \\:  .  /
+       ||:   |_______||:   |
+       ||:   | GRAIL ||:   |
+      _||_   |_______|  _||_
+
+CASTLE OF QUESTIONABLE PLUMBING
+A clerk guards a permits window to the NORTH. The moat gurgles EAST. The road lies WEST. A sign reads: NO QUESTING WITHOUT FORM 27-B.
+Exits: EAST, NORTH, WEST.
+
+> EAST
+
+   ~  ~   ~  ~   ~  ~   ~  ~
+      __        ~      __
+   __/  \__   ~    __/  \__
+  /  o  o  \     /  -  -  \
+  \   __   /     \   __   /
+   \______/       \______/
+  ~  DUCK?   ~  ~   ~  ~
+
+THE MOAT
+Something yellow bobs in the moat. It squeaks with ancient authority. A RUBBER DUCK.
+Exits: WEST.
+
+> TAKE DUCK
+Taken. The duck squeaks once, approvingly. (+10 silliness)
+
+> WEST
+
+          |>>>          |>>>
+      _  _|_  _     _  _|_  _
+     |;|_|;|_|;|   |;|_|;|_|;|
+      \\:  .  /     \\:  .  /
+       ||:   |_______||:   |
+       ||:   | GRAIL ||:   |
+      _||_   |_______|  _||_
+
+CASTLE OF QUESTIONABLE PLUMBING
+A clerk guards a permits window to the NORTH. The moat gurgles EAST. The road lies WEST. A sign reads: NO QUESTING WITHOUT FORM 27-B.
+Exits: EAST, NORTH, WEST.
+
+> NORTH
+
+      ______________________
+     |  PERMITS & QUESTS    |
+     |   ________________   |
+     |  | FORM 27-B      |  |
+     |  |________________|  |
+     |      O  <- CLERK     |
+     |_____/|_______________|
+
+PERMITS WINDOW
+The clerk stamps forms that have not been invented yet. 'Quest permit,' he says. 'Or a tribute of equal silliness.' SOUTH returns to the castle; the quest road runs NORTH for the properly permitted.
+Exits: NORTH, SOUTH.
+
+> TALK TO CLERK
+'Why a duck?' you ask. 'Why not a duck?' he replies, and stamps something. The sensible answer was never going to work here.
+
+> GIVE DUCK TO CLERK
+The clerk salutes the duck, stamps your permit seventeen times, and opens the way NORTH. (+25 silliness)
+
+> NORTH
+
+      /\    /\      /\    /\
+     /  \  /  \    /  \  /  \
+    / /\ \/ /\ \  / /\ \/ /\ \
+       ||    ||      ||    ||
+   ~  a path, probably  ~
+
+THE FOREST OF MILD INCONVENIENCE
+Trees. A path WEST to an orchard, EAST toward a cave mouth, NORTH to a bridge, SOUTH back to the permits window. A STURDY STICK leans against a stump, looking useful.
+Exits: EAST, NORTH, SOUTH, WEST.
+
+> TAKE STICK
+Taken. A fine stick. Every quest needs one. (+5 silliness)
+
+> WEST
+
+          _  .  _  .  _
+        _(o)_(o)_(o)_(o)_
+       /  BERRIES (o)    \
+          ||  ||  ||
+       ___||__||__||___
+
+THE ORCHARD
+Low branches heavy with BERRIES. EAST returns to the forest. Something small has been eating here and leaving tiny, satisfied footprints.
+Exits: EAST.
+
+> TAKE BERRIES
+Taken. Sweet, dark, and exactly snack-sized for something small. (+5 silliness)
+
+> EAST
+
+      /\    /\      /\    /\
+     /  \  /  \    /  \  /  \
+    / /\ \/ /\ \  / /\ \/ /\ \
+       ||    ||      ||    ||
+   ~  a path, probably  ~
+
+THE FOREST OF MILD INCONVENIENCE
+Trees. A path WEST to an orchard, EAST toward a cave mouth, NORTH to a bridge, SOUTH back to the permits window.
+Exits: EAST, NORTH, SOUTH, WEST.
+
+> EAST
+
+           .-~~~~~~~~-.
+        .~              ~.
+      /    .-~~~~~~-.     \
+     |    /  o    o  \     |
+     |   |    \__/    |    |
+      \   \  BEWARE  /    /
+       '.  '-......-'   .'
+        tiny footprints...
+
+THE CAVE OF SMALL TERRORS
+Tiny footprints. A warning sign in very serious lettering. Whatever lives here is small, fluffy, and undefeated. WEST returns to the forest.
+Exits: WEST.
+
+> GIVE BERRIES TO TERROR
+The small terror accepts the berries with grave ceremony, eats every one, and falls asleep mid-bow. Beneath one paw: a BRASS KEY. (+15 silliness)
+
+> TAKE KEY
+Taken, very quietly. (+10 silliness)
+
+> WEST
+
+      /\    /\      /\    /\
+     /  \  /  \    /  \  /  \
+    / /\ \/ /\ \  / /\ \/ /\ \
+       ||    ||      ||    ||
+   ~  a path, probably  ~
+
+THE FOREST OF MILD INCONVENIENCE
+Trees. A path WEST to an orchard, EAST toward a cave mouth, NORTH to a bridge, SOUTH back to the permits window.
+Exits: EAST, NORTH, SOUTH, WEST.
+
+> NORTH
+
+      ________________________
+     /  BRIDGE OF PAPERWORK  /
+    /____[]____[]____[]_____/
+        ||   ~ river ~  ||
+        O  <- KEEPER (retired
+       /|\     from riddling,
+       / \     allegedly)
+
+BRIDGE OF PAPERWORK
+A retired riddle keeper guards the bridge NORTH to a shrine. SOUTH returns to the forest. He is sharpening a riddle. It looks well used.
+Exits: NORTH, SOUTH.
+
+> TALK TO KEEPER
+'One riddle,' says the keeper. 'I squeak in moats, I open permits, I am saluted by clerks. What am I? ANSWER when ready.'
+
+> ANSWER DUCK
+'A duck,' the keeper sighs happily. 'Nobody ever remembers the duck. Cross NORTH.' (+15 silliness)
+
+> NORTH
+
+           /\
+          /  \
+         / /\ \
+        / /  \ \
+       | | () | |   <- something
+       | |____| |      gleams
+       |________|
+
+THE SHRINE OF THE DECENT CUP
+A small stone shrine. Behind a locked grate, something gleams with ancient, cup-like authority. SOUTH crosses back over the bridge.
+Exits: SOUTH.
+
+> UNLOCK GRATE WITH KEY
+The brass key turns with a sound like a small bell clearing its throat. The grate swings open. The GRAIL gleams within reach.
+
+> TAKE GRAIL
+
+              ___________
+             '._==_==_=_.'
+              .-\:      /-.
+             | (|:.     |) |
+              '-|:.     |-'
+                \::.    /
+                 '::. .'
+                   ) (
+                 _.' '._
+                '-------'
+
+You lift the Grail. It is, undeniably, a very decent cup. The coconuts clip-clop a small fanfare. Somewhere, a clerk stamps something in your honor.
+
+THE END. Final silliness: 100 / 100 in 23 moves. Quest complete — thank you for questing.
