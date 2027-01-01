@@ -1,5 +1,7 @@
 # Grail Game
 
+![Preview](docs/preview.svg)
+
 > Part of **Omnica** by Alonza Searer — *omni: we can build anything.*
 > Department: **R&D** · Status: **In development** · Visibility: **public**
 
